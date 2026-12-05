@@ -1,0 +1,4 @@
+interface:
+  display_name: "Silvaco TCAD 仿真与复现"
+  short_description: "审查 Silvaco ATLAS 结构与物理模型，运行扫描并复算原始日志"
+  default_prompt: "用 $silvaco-tcad 检查这份 ATLAS deck，给出复跑步骤和结果验收口径。"
